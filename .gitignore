@@ -1,0 +1,21 @@
+# deps
+node_modules/
+
+# build output
+static/build/
+.render/
+devsite/
+
+# local artifacts
+shots/
+cache/
+*.log
+.DS_Store
+
+# demo media (shipped separately as the YouTube demo)
+video/*.mp4
+video/*.png
+video/vo/
+
+# diagnostic only — a public web trigger costs the Runs on Atlassian trust signal
+manifest.webtrigger.yml
