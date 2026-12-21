@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>RIPPLE</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="app">
+  <header class="bar">
+    <div class="brand">RIPPLE<span class="dot"></span></div>
+    <div class="sub" data-i18n="sub">Project Ripple</div>
+    <form class="keybox" id="keybox" hidden>
+      <input id="keyinput" placeholder="Issue key, e.g. PAY-12" autocomplete="off" spellcheck="false" />
+      <button type="submit" data-i18n="runBtn">Trace</button>
+    </form>
+  </header>
+
+  <section class="focus" id="focus"></section>
+
+  <section class="ctrls" id="ctrls">
+    <button data-kind="delay" class="on" data-i18n="btnDelay">Delay by 3 days</button>
+    <button data-kind="removeOwner" data-i18n="btnOwner">Owner pulled away</button>
+    <button data-kind="addScope" data-i18n="btnScope">Add a requirement</button>
+  </section>
+
+  <section class="stage">
+    <div class="legend" id="legend"></div>
+    <div id="graph" class="graph"></div>
+  </section>
+
+  <section class="plans" id="plans"></section>
+  <footer class="foot" id="foot"></footer>
+</div>
+<script src="bundle.js"></script>
+</body>
+</html>

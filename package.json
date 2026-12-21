@@ -1,0 +1,18 @@
+{
+  "name": "ripple",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/frontend/main.js --bundle --minify --outfile=static/build/bundle.js --loader:.css=css --loader:.svg=file",
+    "build:demo": "esbuild src/frontend/main.js --bundle --minify --alias:@forge/bridge=./src/frontend/bridge-stub.js --outfile=devsite/bundle.js",
+    "test": "node test/engine.test.mjs && node test/loadgraph.test.mjs && node test/sample.test.mjs"
+  },
+  "dependencies": {
+    "@forge/api": "^4.0.0",
+    "@forge/bridge": "^5.0.0",
+    "@forge/resolver": "^1.6.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}

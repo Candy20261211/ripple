@@ -1,0 +1,290 @@
+{
+  "empty": false,
+  "focus": {
+    "key": "ECHO-1",
+    "summary": "Payment Gateway Rework",
+    "status": "To Do",
+    "statusCat": "new",
+    "assignee": "Candy Deng",
+    "dueDate": "2026-12-16"
+  },
+  "edges": [
+    {
+      "from": "ECHO-1",
+      "to": "ECHO-2"
+    },
+    {
+      "from": "ECHO-2",
+      "to": "ECHO-3"
+    },
+    {
+      "from": "ECHO-2",
+      "to": "ECHO-4"
+    },
+    {
+      "from": "ECHO-3",
+      "to": "ECHO-5"
+    },
+    {
+      "from": "ECHO-3",
+      "to": "ECHO-6"
+    },
+    {
+      "from": "ECHO-5",
+      "to": "ECHO-7"
+    },
+    {
+      "from": "ECHO-6",
+      "to": "ECHO-7"
+    },
+    {
+      "from": "ECHO-7",
+      "to": "ECHO-8"
+    }
+  ],
+  "nodes": [
+    {
+      "key": "ECHO-1",
+      "summary": "Payment Gateway Rework",
+      "status": "To Do",
+      "statusCat": "new",
+      "assignee": "Candy Deng",
+      "depth": 0,
+      "shiftDays": 3,
+      "breached": false
+    },
+    {
+      "key": "ECHO-2",
+      "summary": "Order Service Integration",
+      "status": "To Do",
+      "statusCat": "new",
+      "assignee": "Candy Deng",
+      "depth": 1,
+      "shiftDays": 4,
+      "breached": false
+    },
+    {
+      "key": "ECHO-3",
+      "summary": "Refund Flow Regression Test",
+      "status": "To Do",
+      "statusCat": "new",
+      "assignee": "Candy Deng",
+      "depth": 2,
+      "shiftDays": 5,
+      "breached": true
+    },
+    {
+      "key": "ECHO-4",
+      "summary": "Reconciliation Report Update",
+      "status": "To Do",
+      "statusCat": "new",
+      "assignee": "Candy Deng",
+      "depth": 2,
+      "shiftDays": 5,
+      "breached": false
+    },
+    {
+      "key": "ECHO-5",
+      "summary": "Load Test & Capacity Assessment",
+      "status": "To Do",
+      "statusCat": "new",
+      "assignee": "Candy Deng",
+      "depth": 3,
+      "shiftDays": 6,
+      "breached": true
+    },
+    {
+      "key": "ECHO-6",
+      "summary": "Canary Release Plan",
+      "status": "To Do",
+      "statusCat": "new",
+      "assignee": "Candy Deng",
+      "depth": 3,
+      "shiftDays": 6,
+      "breached": false
+    },
+    {
+      "key": "ECHO-7",
+      "summary": "v2 Full Release",
+      "status": "To Do",
+      "statusCat": "new",
+      "assignee": "Candy Deng",
+      "depth": 4,
+      "shiftDays": 7,
+      "breached": true
+    },
+    {
+      "key": "ECHO-8",
+      "summary": "Support Training & Script Update",
+      "status": "To Do",
+      "statusCat": "new",
+      "assignee": "Candy Deng",
+      "depth": 5,
+      "shiftDays": 8,
+      "breached": true
+    }
+  ],
+  "chains": [
+    {
+      "path": [
+        "ECHO-1",
+        "ECHO-2",
+        "ECHO-3",
+        "ECHO-5",
+        "ECHO-7",
+        "ECHO-8"
+      ],
+      "totalShift": 8
+    },
+    {
+      "path": [
+        "ECHO-1",
+        "ECHO-2",
+        "ECHO-3",
+        "ECHO-6",
+        "ECHO-7",
+        "ECHO-8"
+      ],
+      "totalShift": 8
+    },
+    {
+      "path": [
+        "ECHO-1",
+        "ECHO-2",
+        "ECHO-4"
+      ],
+      "totalShift": 5
+    }
+  ],
+  "affected": [
+    {
+      "key": "ECHO-2",
+      "summary": "Order Service Integration",
+      "status": "To Do",
+      "assignee": "Candy Deng",
+      "dueDate": "2026-12-17",
+      "depth": 1,
+      "shiftDays": 4,
+      "slackDays": 5,
+      "breachDays": 0,
+      "breached": false
+    },
+    {
+      "key": "ECHO-3",
+      "summary": "Refund Flow Regression Test",
+      "status": "To Do",
+      "assignee": "Candy Deng",
+      "dueDate": "2026-12-16",
+      "depth": 2,
+      "shiftDays": 5,
+      "slackDays": 4,
+      "breachDays": 1,
+      "breached": true
+    },
+    {
+      "key": "ECHO-4",
+      "summary": "Reconciliation Report Update",
+      "status": "To Do",
+      "assignee": "Candy Deng",
+      "dueDate": "2026-12-19",
+      "depth": 2,
+      "shiftDays": 5,
+      "slackDays": 7,
+      "breachDays": 0,
+      "breached": false
+    },
+    {
+      "key": "ECHO-5",
+      "summary": "Load Test & Capacity Assessment",
+      "status": "To Do",
+      "assignee": "Candy Deng",
+      "dueDate": "2026-12-17",
+      "depth": 3,
+      "shiftDays": 6,
+      "slackDays": 5,
+      "breachDays": 1,
+      "breached": true
+    },
+    {
+      "key": "ECHO-6",
+      "summary": "Canary Release Plan",
+      "status": "To Do",
+      "assignee": "Candy Deng",
+      "dueDate": "2026-12-18",
+      "depth": 3,
+      "shiftDays": 6,
+      "slackDays": 6,
+      "breachDays": 0,
+      "breached": false
+    },
+    {
+      "key": "ECHO-7",
+      "summary": "v2 Full Release",
+      "status": "To Do",
+      "assignee": "Candy Deng",
+      "dueDate": "2026-12-18",
+      "depth": 4,
+      "shiftDays": 7,
+      "slackDays": 6,
+      "breachDays": 1,
+      "breached": true
+    },
+    {
+      "key": "ECHO-8",
+      "summary": "Support Training & Script Update",
+      "status": "To Do",
+      "assignee": "Candy Deng",
+      "dueDate": "2026-12-19",
+      "depth": 5,
+      "shiftDays": 8,
+      "slackDays": 7,
+      "breachDays": 1,
+      "breached": true
+    }
+  ],
+  "plans": [
+    {
+      "id": "A",
+      "name": "Keep the plan",
+      "tag": "Ship on the current schedule",
+      "delayDays": 8,
+      "breaches": 4,
+      "extraPersonDays": 0,
+      "risk": "4 commitments break, worst slip 1 day(s)"
+    },
+    {
+      "id": "B",
+      "name": "Add people",
+      "tag": "Halve the slip by running in parallel",
+      "delayDays": 4,
+      "breaches": 0,
+      "extraPersonDays": 11,
+      "risk": "New hires produce ~50% for the first 3 days; thin handover notes cost another 1-2 days"
+    },
+    {
+      "id": "C",
+      "name": "Cut scope",
+      "tag": "Out of this release: ECHO-3 / ECHO-6 / ECHO-7 / ECHO-8 / ECHO-5",
+      "delayDays": 5,
+      "breaches": 0,
+      "extraPersonDays": 0,
+      "cut": [
+        "ECHO-3",
+        "ECHO-6",
+        "ECHO-7",
+        "ECHO-8",
+        "ECHO-5"
+      ],
+      "risk": "ECHO-3 'Refund Flow Regression Test' and 4 downstream tasks leave this release — the acceptance scope needs re-sign-off"
+    }
+  ],
+  "assumptions": [
+    "+1 day of rework per dependency layer crossed",
+    "Tasks with no due date are treated as 14 days of slack",
+    "Effort from the issue estimate; 3 person-days when there is none"
+  ],
+  "change": {
+    "kind": "delay",
+    "days": 3
+  }
+}

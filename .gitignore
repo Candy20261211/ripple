@@ -1,0 +1,14 @@
+# deps
+node_modules/
+
+# local artifacts
+.render/
+devsite/
+shots/
+cache/
+*.log
+.DS_Store
+
+# NOTE: static/build/ is intentionally NOT ignored.
+# manifest.yml serves resources from static/build, so index.html, style.css
+# and bundle.js must be in the repository for a clone to deploy.
