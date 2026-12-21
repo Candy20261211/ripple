@@ -9,6 +9,24 @@ This repository is the exact source of the build that is deployed to production
 (v2.51.0) and installed at `mushroom-kingdom.atlassian.net` and two clean demo sites.
 No configuration or credentials are included.
 
+## Try it in your Jira (judge walkthrough, about one minute)
+
+1. Open <https://v.gd/Zoaslj> and pick your Jira site (you need to be a site admin;
+   the app asks for only `read:jira-work` and `read:jira-user`).
+2. In Jira go to **Apps → RIPPLE — Pre-Mortem for Jira**, or open any issue and look at
+   the **RIPPLE** panel on the right.
+3. A fresh site has no "blocks" links yet, so the panel offers **See a sample ripple →**.
+   Click it: eleven issues, five layers, five commitments broken, the worst chain
+   highlighted end to end, and three plans side by side (keep the plan / add people /
+   cut scope), each with days and cost. The banner says it is sample data; nothing is
+   written to your Jira.
+4. Then type the key of any issue that has "blocks" links and press Enter. Reads go
+   through the Forge proxy as the signed-in user, so you only see issues you already
+   have permission to see.
+
+App ID (Developer Console): `94db3624-a616-41f8-a786-083a8e0aca65` — demo video (57 s):
+<https://youtu.be/tKk6KiIu2Zw>
+
 ## What it does
 
 Given a Jira issue, RIPPLE walks outward through `blocks` links (5 layers, paged, capped
