@@ -27,6 +27,15 @@ No configuration or credentials are included.
 App ID (Developer Console): `94db3624-a616-41f8-a786-083a8e0aca65` — demo video (57 s):
 <https://youtu.be/tKk6KiIu2Zw>
 
+## Screenshots
+
+| Full-page view (built-in sample) | A plan selected |
+| --- | --- |
+| ![Full-page view of the sample ripple](docs/screenshot-fullpage.png) | ![Plan A selected](docs/screenshot-sample.png) |
+
+Both are the shipped UI (v2.51.0) on the built-in 11-issue sample
+(`See a sample ripple →`), light theme — the same view the demo video shows.
+
 ## What it does
 
 Given a Jira issue, RIPPLE walks outward through `blocks` links (5 layers, paged, capped
