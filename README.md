@@ -9,7 +9,7 @@ This repository is the exact source of the build that is deployed to production
 (v2.51.0) and installed at `mushroom-kingdom.atlassian.net` and two clean demo sites.
 No configuration or credentials are included.
 
-## Try it in your Jira (judge walkthrough, about one minute)
+## Testing instructions — try it in your Jira (about one minute)
 
 1. Open <https://v.gd/Zoaslj> and pick your Jira site (you need to be a site admin;
    the app asks for only `read:jira-work` and `read:jira-user`).
@@ -26,6 +26,21 @@ No configuration or credentials are included.
 
 App ID (Developer Console): `94db3624-a616-41f8-a786-083a8e0aca65` — demo video (57 s):
 <https://youtu.be/tKk6KiIu2Zw>
+
+## How this meets the technology requirement
+
+RIPPLE is built on Atlassian's Forge platform and integrates with Jira Cloud — the only
+Atlassian product, and the only system, it reads from.
+
+- **Forge platform:** one app with two Forge modules (`jira:issuePanel`,
+  `jira:globalPage`, Custom UI) and a Forge resolver (`src/index.js`); built and
+  deployed with the Forge CLI.
+- **Jira data only:** every read goes through the Forge proxy
+  (`api.asUser().requestJira()` with the `route` tag) against Jira Cloud REST API v3 —
+  issue links, assignees, due dates, status categories, estimates. Nothing else.
+- **Runs on Atlassian:** no outbound network calls, no external service, no model call
+  at runtime; the cascade is computed deterministically inside the resolver. The
+  production version is eligible for the Runs on Atlassian program.
 
 ## Screenshots
 
