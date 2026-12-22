@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RIPPLE — copy this into your Devpost description</title>
+<style>
+ body{margin:0;background:#f6f1e6;color:#1f2937;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif}
+ main{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+ h1{font-size:20px;margin:8px 0 4px}
+ .steps{background:#fff;border:1px solid #e5dcc8;border-radius:12px;padding:14px 16px;margin:14px 0}
+ .steps ol{margin:6px 0 0;padding-left:22px}
+ .steps li{margin:4px 0}
+ button{display:block;width:100%;padding:16px;font-size:18px;font-weight:600;border:0;border-radius:12px;background:#1d4ed8;color:#fff;margin:10px 0;cursor:pointer}
+ button.ok{background:#15803d}
+ textarea{width:100%;box-sizing:border-box;height:46vh;min-height:260px;margin-top:8px;padding:12px;border:1px solid #cbd5e1;border-radius:10px;font:13px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#fff}
+ .hint{font-size:13px;color:#6b7280;margin:6px 0 0}
+</style>
+</head>
+<body>
+<main>
+<h1>RIPPLE — paste this at the end of the Devpost description</h1>
+<div class="steps">
+<ol>
+<li>Tap <b>Copy the text</b> below.</li>
+<li>Open the project on Devpost → <b>Edit project</b>.</li>
+<li>Put the cursor at the very end of the description (after <i>…not vibes.</i>), press Enter, paste.</li>
+<li><b>Save</b>. (Optional: in the same pass, Category → Apps for Software Teams.)</li>
+</ol>
+</div>
+<button id="copy">Copy the text</button>
+<button id="sel" type="button">Select all (fallback)</button>
+<textarea id="t" readonly spellcheck="false">## Try it
+
+**Install RIPPLE:** [pick your Jira site](https://v.gd/Zoaslj) — **App ID:** 94db3624-a616-41f8-a786-083a8e0aca65 — demo video (57 s): https://youtu.be/tKk6KiIu2Zw
+
+### Testing instructions (about one minute, no setup)
+
+1. Open the install link and pick your Jira site (you need to be a site admin; the app asks for only `read:jira-work` and `read:jira-user`).
+2. In Jira go to **Apps → RIPPLE — Pre-Mortem for Jira**, or open any issue and look at the **RIPPLE** panel on the right.
+3. A fresh site has no "blocks" links yet, so the panel offers **See a sample ripple →**. Click it: eleven issues, five layers, five commitments broken, the worst chain highlighted end to end, and three plans side by side (keep the plan / add people / cut scope), each with days and cost. The banner says it is sample data; nothing is written to your Jira.
+4. Then type the key of any issue that has "blocks" links and press Enter. Reads go through the Forge proxy as the signed-in user, so you only see issues you already have permission to see.
+
+If any step behaves differently from this description, leave a comment — we read them through the judging period.
+
+## How this meets the technology requirement
+
+Built on Atlassian's Forge platform and integrated with Jira Cloud, the only Atlassian product it reads from. It declares the `jira:issuePanel` and `jira:globalPage` modules, reads through `api.asUser().requestJira()` with `read:jira-work` + `read:jira-user`, and stores nothing. No external service, no outbound call, no API key: every number in the panel comes from data already inside the customer's Jira.
+</textarea>
+<p class="hint" id="hint">The box holds exactly the markdown to append. Nothing else on the page needs copying.</p>
+<script>
+const t=document.getElementById('t');
+const hint=document.getElementById('hint');
+document.getElementById('copy').addEventListener('click',async()=>{
+  try{ await navigator.clipboard.writeText(t.value); hint.textContent='Copied — '+t.value.length+' characters. Now paste it at the end of the Devpost description.'; }
+  catch(e){ t.focus(); t.select(); hint.textContent='Press copy again (or long-press the text → Copy).'; }
+});
+document.getElementById('sel').addEventListener('click',()=>{ t.focus(); t.select(); });
+</script>
+</main>
+</body>
+</html>
